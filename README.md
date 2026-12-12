@@ -1,6 +1,6 @@
 # 👋 Patricia Wintrebert
 
-**ML/AI Lead Engineer · Python · Automation · Agentic Systems**
+**ML/AI Engineer · Python · Quantitative Research · Agentic Systems**
 
 📍 Based in Switzerland · 🌍 Open to Full Remote Opportunities  
 📧 patricia@wintrebert.ch  
@@ -10,7 +10,10 @@
 
 ## 💡 About Me
 
-AI engineer and technical lead specializing in **RAG systems, agentic workflows, and production AI deployment**. I design and ship end-to-end AI solutions, from data ingestion and vector indexing to LLM orchestration and cloud deployment, in fast-paced, startup-style environments.
+AI engineer and technical lead specializing in **RAG systems, agentic workflows, and production AI deployment**. 
+My professional experience focuses on designing and deploying complex AI systems, combining applied machine learning, software engineering, cloud architecture and technical leadership.
+
+My research interests lie in understanding how mathematical models, statistical methods and computational techniques can be applied to financial markets and decision-making under uncertainty.
 
 I bridge the gap between business needs and technical execution: hands-on in the code, fluent with stakeholders, and experienced leading remote development teams across the full delivery lifecycle.
 
@@ -36,68 +39,60 @@ I don't do well with micromanagement or decisions made without data.
 Decision-making style: 50% Thinking / 50% Feeling, enough logic to kill a bad idea early, enough pragmatism to know when *shipped* beats *perfect*.
 
 ---
+### Research Interests
 
-## 🚀 Key Skills
+- Quantitative Finance & Financial Mathematics
+- Systematic and Algorithmic Trading
+- Statistical Modelling & Inference
+- Time Series Analysis
+- Market Microstructure
+- Volatility Dynamics
+- Portfolio Optimization
+- Risk Management
+- Machine Learning for Financial Markets
+- Stochastic Processes
 
-### 🧠 AI / ML & Agentic Systems
-- RAG pipelines, vector databases (Qdrant, pgvector), embeddings (OpenAI, Azure OpenAI)
-- LLM orchestration, multi-agent systems, MCP-compatible agentic workflows
-- Claude API, OpenAI API, LangChain, NLP, Generative AI
-- Python, FastAPI, Pydantic
+### Current Research & Development
 
-### ☁️ Cloud & DevOps
-- AWS (Lambda, App Runner, ECS, ECR, Amplify, RDS)
-- Azure (OpenAI, Speech)
-- Docker, GitHub Actions CI/CD, Supabase
-- MLOps, production monitoring
-
-### 🖥️ Frontend & Full-Stack
-- Next.js 14, React, TypeScript, Tailwind CSS
-- REST APIs, Supabase auth, RLS
-
-### 🧭 Management & Delivery
-- Agile / Scrum, sprint coordination, remote team management
-- Stakeholder workshops, business-to-architecture translation
-- End-to-end deployment ownership
+- Development of Python-based quantitative research tools
+- Systematic strategy backtesting and performance evaluation
+- Exploration of market inefficiencies and statistical signals
+- Analysis of market regimes, momentum and volatility
+- Research into robust strategy validation methodologies
+- AI-assisted quantitative research workflows
 
 ---
 
-## 💼 Experience
+## Technical Stack
 
-### 🔹 **data IQ AG · Insight Lab AI** — Zug, Switzerland *(07/2023 – Present)*
+### Scientific Computing & Research
 
-**ML/AI Lead Engineer & Forward Deployed AI Engineer** · Remote · Contract
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-data IQ AG is a Swiss AI consulting agency specialized in Market Research, Qualitative Research, and Customer Experience. Insight Lab AI is its flagship SaaS platform for the full qualitative research lifecycle — transcription, anonymisation, and AI-assisted reporting.
+Python · Numerical Computing · Data Analysis · Backtesting · Statistical Modelling
 
-**What I shipped in production:**
+### Artificial Intelligence & Machine Learning
 
-- Designed and owned end-to-end delivery of RAG pipelines and AI agents: data ingestion, embeddings, vector storage (Qdrant + pgvector), API serving via AWS Lambda
-- Built agentic workflows integrating LLMs (OpenAI, Claude) with client data and internal APIs — MCP-compatible orchestration layer for multi-step agent execution
-- Built a custom RAG system for a major German market research firm: ingested qual discussion guides + quant questionnaires, indexed vectors with metadata in Qdrant, FastAPI backend on AWS App Runner (ECR + RDS PostgreSQL), cosine similarity search with multi-filter support
-- Built and deployed a custom qualitative survey platform for consulting operations: conversational flow, AI-driven probe generation (Azure OpenAI + probabilistic topic extraction), Azure Speech transcription, FastAPI on AWS ECS, Next.js on Amplify, Supabase with RLS
-- Built and operate a production multi-agent coding orchestration system: Claude Code across isolated git worktrees, Notion as operational source of truth, GitHub Actions CI, automated cost quota guard, persistent agent knowledge base for durable cross-session context
-- Contributed to Insight Lab AI core development: project management, sprint coordination, hands-on development, CI/CD ownership
-- Supervised developers, led agile sprints, owned deployments end-to-end
-- Conducted technical workshops; translated client needs into concrete architecture
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
-**Stack:** Python · FastAPI · Next.js · React · TypeScript · AWS Lambda · App Runner · ECS · Amplify · Qdrant · pgvector · OpenAI API · Claude API · Supabase · RAG · Docker · GitHub Actions · Agile
+Applied ML · NLP · RAG · LLM Orchestration · Multi-Agent Systems · MCP · Embeddings
 
----
+### Software & Data Engineering
 
-### 🔹 **InsightSphere** — Zurich, Switzerland *(08/2024 – 11/2024)*
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-**AI Engineer**
+FastAPI · Pydantic · PostgreSQL · Qdrant · pgvector · REST APIs · Data Pipelines · CI/CD
 
-- Contributed to development of AI-powered tools for conversational data analysis
+### Cloud & Infrastructure
 
----
-
-### 🔹 **Women++** — Zurich, Switzerland *(09/2023 – 11/2023)*
-
-**ML Engineer**
-
-- Participated in applied machine learning projects supporting women in tech initiatives
+AWS Lambda · App Runner · ECS · ECR · RDS · Amplify · Azure OpenAI · Azure Speech · Supabase
 
 ---
 
